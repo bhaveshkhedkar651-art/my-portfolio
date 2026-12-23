@@ -1,0 +1,15 @@
+{
+  "name": "BHAVESH RAJU KHEDKAR",
+  "role": "BCA Student | Full Stack Web Developer Intern",
+  "location": "Shahada, Maharashtra, India (Remote-ready)",
+  "phone": "8329006552",
+  "email": "bhaveshkhedkar651@gmail.com",
+  "github": "https://github.com/bhaveshkhedkar651-art",
+  "linkedin": "https://www.linkedin.com/in/bhavesh-khedkar-705a4b430/",
+  "summary": "Motivated Third-Year BCA student with hands-on experience in HTML, CSS, JavaScript, Python, PHP, Java, and REST APIs.",
+  "skills": {
+    "mustKnow": ["REST APIs", "HTML", "CSS", "Python", "Java", "PostgreSQL (learning)"],
+    "niceToHave": ["JavaScript", "Git/GitHub", "React (learning)", "Node.js (learning)"],
+    "other": ["C++ (DSA)", "PHP", "Oracle SQL", "Three.js", "WebGL"]
+  }
+}
